@@ -1,0 +1,435 @@
+{
+  "name": "NebulaSlams Act 1-2 Crossbow Leveling (Lv 1-21 SSF)",
+  "author": "TyrNebula / PoE2-Companion 1.0",
+  "link": "",
+  "description": "Fully connected Act 1-2 Crossbow Grenade tree (27 passives, covers Lv 1-22+ incl. quest points) for Huntress. Hoard 5-7k gold and load NebulaSlams_SpiritWalker_Monkey.build at Lv 22 after Trial 1 (Wild Protector).",
+  "ascendancy": "Huntress2",
+  "passives": [
+    {
+      "id": "projectiles15",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Projectile Damage: 10% increased Projectile Damage"
+    },
+    {
+      "id": "projectiles22",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Projectile Damage: 10% increased Projectile Damage"
+    },
+    {
+      "id": "attack_speed3",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Attack Speed: 3% increased Attack Speed"
+    },
+    {
+      "id": "attack_speed7",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Attack Speed: 3% increased Attack Speed"
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[1/5] Primal Instinct (Huntress override): +8% Attack Speed, +6% AoE, +10 DEX."
+    },
+    {
+      "id": "accuracy9",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Accuracy: 8% increased Accuracy Rating"
+    },
+    {
+      "id": "accuracy18",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Eagle Eye: +30 to Accuracy Rating; 10% increased Accuracy Rating"
+    },
+    {
+      "id": "accuracy8",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Accuracy: 8% increased Accuracy Rating"
+    },
+    {
+      "id": "ranger_huntress_notable1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[2/5] Blur: early evasion + movement/skill speed."
+    },
+    {
+      "id": "dexterity23_",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity31",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "ranged1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Projectile Damage: 10% increased Projectile Damage"
+    },
+    {
+      "id": "ranged2",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Projectile Damage: 10% increased Projectile Damage"
+    },
+    {
+      "id": "ranged4",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Projectile Damage: 10% increased Projectile Damage"
+    },
+    {
+      "id": "ranged31",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[3/5] Careful Aim: Crossbow projectile damage & accuracy."
+    },
+    {
+      "id": "ranged3",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Stun Buildup: 15% increased Stun Buildup"
+    },
+    {
+      "id": "ranged32",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[4/5] Heavy Ammunition: Crossbow Grenade hit & stun damage."
+    },
+    {
+      "id": "projectiles16",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Projectile Damage: 10% increased Projectile Damage"
+    },
+    {
+      "id": "projectiles23",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[5/5] Stalk and Leap (Huntress override): bridge until Lv 22 Trial 1 Wild Protector respec (save 5-7k gold)."
+    },
+    {
+      "id": "exploiting_elemental_ailments8",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Ailment Chance: 10% increased chance to inflict Ailments"
+    },
+    {
+      "id": "exploiting_elemental_ailments10",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[6/8] Vile Wounds: 33% increased Hit damage vs Ailment-affected enemies (Gas/Flash/Explosive Grenades)."
+    },
+    {
+      "id": "dexterity33",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "strength43",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity28",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "duelist_mercenary_notable2",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[7/8] Remorseless: 15% increased Projectile Damage + 30% Stun buildup within 2m."
+    },
+    {
+      "id": "cooldowns1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Cooldown Recovery Rate: 5% increased Cooldown Recovery Rate"
+    },
+    {
+      "id": "cooldowns20",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "[8/8] Volatile Catalyst: 8% increased AoE + 10% Cooldown Recovery Rate for Grenades."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemExplosiveGrenade",
+      "level_interval": [
+        1,
+        22
+      ],
+      "additional_text": "Main Act 1-2 Crossbow boss/combo grenade.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            1,
+            22
+          ],
+          "additional_text": "Socket 1: Elemental Armament I."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemExpedite",
+          "level_interval": [
+            2,
+            22
+          ],
+          "additional_text": "Socket 2: Short Fuse I (faster detonation)."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            2,
+            13
+          ],
+          "additional_text": "Early AoE (drop at Lv 13)."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemGasGrenade",
+      "level_interval": [
+        5,
+        22
+      ],
+      "additional_text": "Lv 5 clear grenade (detonates with Explosive Grenade; drop Permafrost Bolts).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCorrosion",
+          "level_interval": [
+            5,
+            22
+          ],
+          "additional_text": "Socket 1: Corrosion."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemArmourExplosion",
+          "level_interval": [
+            5,
+            22
+          ],
+          "additional_text": "Socket 2: Armour Explosion."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemFlashGrenade",
+      "level_interval": [
+        3,
+        22
+      ],
+      "additional_text": "Lv 3 stun/shock utility.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "level_interval": [
+            3,
+            22
+          ],
+          "additional_text": "Socket 1: Lightning Attunement (moves to Wild Protector later)."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemPermafrostBolts",
+      "level_interval": [
+        1,
+        5
+      ],
+      "additional_text": "Early Act 1 clear until Lv 5 Gas Grenade.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "level_interval": [
+        10,
+        22
+      ],
+      "additional_text": "Freythorn +30 Spirit boss buff until Lv 22 Wild Protector swap.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Buy/loot Makeshift Crossbow from Renly in Clearfell ASAP. Upgrade Crossbow eDPS every few levels."
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Watch vendors/drops for +1 Minion Skills Helm for Lv 22 swap."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Life + Cold Res (for Geonor) / Evasion."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Attack damage + Resistances."
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "10-20% Movement Speed + Resistances."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Watch vendors for +1 Minion Skills or Spirit Amulet for Lv 22 swap."
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Attack damage + Cold/Light Resistances."
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Attack damage + Resistances."
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Life + Resistances + Charm slot."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Instant / high-recovery Life & Mana Flasks."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        22
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Thawing Charm (Freeze immune) + Stone Charm."
+    }
+  ]
+}

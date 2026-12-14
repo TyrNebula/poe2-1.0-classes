@@ -1,0 +1,491 @@
+{
+  "name": "NebulaSlams \u2014 Stage 1 Leveling (Lv 22\u201359 \u00b7 Monkey & Haste Boar)",
+  "author": "PoE2-Companion",
+  "link": "",
+  "description": "Stage 1 Leveling tree (79 regular + 4 ascendancy = 83 allocated passives, excl. free start nodes) for Lv 22\u201359 w/ ~21 campaign quest points.",
+  "ascendancy": "Huntress2",
+  "passives": [
+    {
+      "id": "AscendancyHuntress2Small3"
+    },
+    {
+      "id": "AscendancyHuntress2Notable3"
+    },
+    {
+      "id": "AscendancyHuntress2Small7"
+    },
+    {
+      "id": "AscendancyHuntress2Notable7"
+    },
+    {
+      "id": "evasion11"
+    },
+    {
+      "id": "dexterity25"
+    },
+    {
+      "id": "dexterity24_"
+    },
+    {
+      "id": "dexterity23_"
+    },
+    {
+      "id": "dexterity22"
+    },
+    {
+      "id": "dexterity21"
+    },
+    {
+      "id": "dexterity20"
+    },
+    {
+      "id": "attributes29"
+    },
+    {
+      "id": "dexterity34"
+    },
+    {
+      "id": "attributes36"
+    },
+    {
+      "id": "dexterity12_"
+    },
+    {
+      "id": "dexterity54"
+    },
+    {
+      "id": "dexterity55"
+    },
+    {
+      "id": "dexterity82_"
+    },
+    {
+      "id": "dexterity81"
+    },
+    {
+      "id": "companions60"
+    },
+    {
+      "id": "companions61"
+    },
+    {
+      "id": "companions66"
+    },
+    {
+      "id": "dexterity52"
+    },
+    {
+      "id": "companions67"
+    },
+    {
+      "id": "companions63"
+    },
+    {
+      "id": "companions62__"
+    },
+    {
+      "id": "companions52"
+    },
+    {
+      "id": "dexterity51"
+    },
+    {
+      "id": "attributes10"
+    },
+    {
+      "id": "companions10"
+    },
+    {
+      "id": "companions11"
+    },
+    {
+      "id": "companions9"
+    },
+    {
+      "id": "companions18"
+    },
+    {
+      "id": "companions2"
+    },
+    {
+      "id": "companions15"
+    },
+    {
+      "id": "companions1_"
+    },
+    {
+      "id": "companions27"
+    },
+    {
+      "id": "companions25"
+    },
+    {
+      "id": "companions6"
+    },
+    {
+      "id": "companions12"
+    },
+    {
+      "id": "companions5"
+    },
+    {
+      "id": "passive_keystone_two_companions"
+    },
+    {
+      "id": "attributes9"
+    },
+    {
+      "id": "dexterity80"
+    },
+    {
+      "id": "attributes37"
+    },
+    {
+      "id": "dexterity75"
+    },
+    {
+      "id": "dexterity76"
+    },
+    {
+      "id": "duelist_minions1"
+    },
+    {
+      "id": "duelist_minions8"
+    },
+    {
+      "id": "duelist_minions11"
+    },
+    {
+      "id": "companions33"
+    },
+    {
+      "id": "companions4"
+    },
+    {
+      "id": "attributes20-"
+    },
+    {
+      "id": "attributes19"
+    },
+    {
+      "id": "dexterity64"
+    },
+    {
+      "id": "duelist_minions3_"
+    },
+    {
+      "id": "duelist_minions4"
+    },
+    {
+      "id": "duelist_minions5_"
+    },
+    {
+      "id": "companions21"
+    },
+    {
+      "id": "duelist_minions9"
+    },
+    {
+      "id": "dexterity85_"
+    },
+    {
+      "id": "companions41"
+    },
+    {
+      "id": "companions65"
+    },
+    {
+      "id": "companions64"
+    },
+    {
+      "id": "companions51"
+    },
+    {
+      "id": "dexterity50"
+    },
+    {
+      "id": "evasion24_"
+    },
+    {
+      "id": "evasion27"
+    },
+    {
+      "id": "evasion22"
+    },
+    {
+      "id": "evasion32"
+    },
+    {
+      "id": "evasion16"
+    },
+    {
+      "id": "evasion26"
+    },
+    {
+      "id": "evasion33"
+    },
+    {
+      "id": "evasion8"
+    },
+    {
+      "id": "evasion15"
+    },
+    {
+      "id": "evasion6"
+    },
+    {
+      "id": "evasion10"
+    },
+    {
+      "id": "evasion7_"
+    },
+    {
+      "id": "azmerianimals38"
+    },
+    {
+      "id": "azmerianimals39"
+    },
+    {
+      "id": "azmerianimals42"
+    },
+    {
+      "id": "evasion17_"
+    },
+    {
+      "id": "evasion31"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemWildProtector",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMinionMeleeSplash"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemLoyalty"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemEnormity"
+        }
+      ],
+      "additional_text": "Companion: Mighty Silverfist"
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemFeedingFrenzy"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRage"
+        }
+      ],
+      "additional_text": "Companion: Diretusk Boar"
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPainOffering",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemDanseMacabre"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemElementalArmy"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemLastGasp"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDeathmarch"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCorrosion"
+        },
+        {
+          "id": "Metadata/Items/Gems/SkillGemDespair"
+        },
+        {
+          "id": "Metadata/Items/Gem/SkillGemFreezingMark"
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Spirit Collar Gold Amulet (Rare, iLvl 35)"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Ambush Bind Plate Belt (Rare, iLvl 38)"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Enfolding Dawn Pilgrim Vestments (Unique, iLvl 15)"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Empyrean Track Lattice Sandals (Rare, iLvl 44)"
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Drizzling Thawing Charm of the Medic Drizzling Thawing Charm of the Medic (Magic, iLvl 13)"
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "Blooming Silver Charm of the Wide Blooming Silver Charm of the Wide (Magic, iLvl 38)"
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Gargantuan Life Flask Gargantuan Life Flask (Normal, iLvl 42)"
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "Abundant Gargantuan Mana Flask of the Endless Abundant Gargantuan Mana Flask of the Endless (Magic, iLvl 41)"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Rapture Fingers Intricate Gloves (Rare, iLvl 43)"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Grim Salvation Cultist Crown (Rare, iLvl 22)"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Damnation Finger Ruby Ring (Rare, iLvl 24)"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Doom Gyre Topaz Ring (Rare, iLvl 38)"
+    },
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Rapture Smasher Rattling Sceptre (Rare, iLvl 20)"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Corruption Pith Woven Focus (Rare, iLvl 48)"
+    }
+  ]
+}

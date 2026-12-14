@@ -1,0 +1,1441 @@
+{
+  "name": "NebulaShadows Trapper (Build 1/2: Lv 1-52 Infiltrator)",
+  "author": "PoE2-Companion",
+  "link": "",
+  "description": "Build 1/2 (Infiltrator Trapper Lv 1-52+, all 79 passives set to [1, 100] with real Trap CDR ring path Devastating Devices -> Clever Construction -> Prospero's Pact). Carry Freezing Trap + Concussive Trap + 0-Mana Shrapnel Trap to Act 5 Lv 52 (before Trial 3), then switch to Build 2/2: NebulaShadows_Assassin.build.",
+  "ascendancy": "Shadow2",
+  "passives": [
+    {
+      "id": "attack_speed25",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed27",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals14",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals15",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[1/16 · Act 1] Nimble Hands (Shadow override): +8% Skill Speed, +5 Dex/Int."
+    },
+    {
+      "id": "lightning42",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "lightning41",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[2/16 · Act 1] Weak Points (Shadow override): +16% Dmg on Impale Extraction + +16% Dmg on Ailment."
+    },
+    {
+      "id": "attack_speed46",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed37",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[3/16 · Act 1] Careful Planning (Shadow override): +5% Skill Speed, +15% CDR."
+    },
+    {
+      "id": "attack_speed47",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "intelligence10",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "attack41__",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack42",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack43",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack45",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[4/16 · Act 1] Concussive Attack: +25% Attack Damage, +15% Stun Buildup."
+    },
+    {
+      "id": "attributes28",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "intelligence7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "area_attacks44",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks51",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks52",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks58",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[5/16 · Act 2] Dizzying Sweep: +20% Attack Area Damage, +10% Attack AoE."
+    },
+    {
+      "id": "attack22",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack24",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack27",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[6/16 · Act 2] Killer Instinct: +40% Attack Dmg Full Life / +60% Low Life."
+    },
+    {
+      "id": "attack25",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity44",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "shadow_traps11_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_traps7",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_traps10",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_traps5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[7/16 · Act 2] Engineering Enigma: +1 Trap Cooldown Use."
+    },
+    {
+      "id": "shadow_traps9",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_traps1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[8/16 · Act 2] Specialty Sapper: +1 Freeze/Electrocute Consume (4x Icy Blast!), 10% Rearm."
+    },
+    {
+      "id": "shadow_traps13",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_traps6_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[9/16 · Act 2] Catalytic Trigger: 10% chance per Ailment on kill to gain a Trap CD use."
+    },
+    {
+      "id": "dexterity5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "cold29",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "cold39__",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[10/16 · Act 3] Paralysed in Fear (Shadow override): Intimidates Frozen bosses (+10% dmg taken)."
+    },
+    {
+      "id": "criticals12",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals3",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[11/16 · Act 3] Assassinate (Shadow override): +20% Crit Dmg Bonus, +10 Mana on Crit Kill."
+    },
+    {
+      "id": "attributes41",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "intelligence25",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "intelligence67",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "trap3_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "trap5",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "trap6",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "trap17",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[14/16 · Act 4-5] Devastating Devices: Stealth-break Traps get up to +40% Surpassing Rearm."
+    },
+    {
+      "id": "trap9",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "trap12",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "trap13",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[12/16 · Act 4-5] Clever Construction: +1 to Level of all Trap Skills, +1 Trap Limit."
+    },
+    {
+      "id": "trap10",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "trap11",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "trap18",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[13/16 · Act 4-5] Prosperos Pact: Stealth-break Traps get up to 66% Lucky Hits."
+    },
+    {
+      "id": "dexterity46",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity47",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "attributes11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity48",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "attributes34",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity50",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "attributes10",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity51",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "dexterity52",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 INT until ~75+ INT (+2 Mana/INT + Lv8-9 Cold gems), then split DEX/INT."
+    },
+    {
+      "id": "hazards10",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "hazards8",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "hazards12",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "hazards3",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[15/16 · Act 5-6] Escalating Mayhem: +10% Damage per Hazard triggered in 8s (max 50%)."
+    },
+    {
+      "id": "shadow_traps23",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_traps16",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_traps4",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[16/16 · Act 5-6] Mechanical Genius: +10% Life & Mana Regen per Hazard triggered (max 30%)."
+    },
+    {
+      "id": "AscendancyShadow2Small5_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "1st Ascendancy (Act 2 Sekhemas): Travel to Expert Planning."
+    },
+    {
+      "id": "AscendancyShadow2Notable6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "1st Ascendancy (Act 2 Sekhemas): Expert Planning (+1 CD Use, 30% CDR)."
+    },
+    {
+      "id": "AscendancyShadow2Small2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "2nd Ascendancy (Act 3 Chaos): Travel to The Lords Labyrinth (Dart Traps)."
+    },
+    {
+      "id": "AscendancyShadow2Notable2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "2nd Ascendancy (Act 3 Chaos): The Lords Labyrinth (Dart Traps)."
+    },
+    {
+      "id": "AscendancyShadow2Small6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "3rd Ascendancy (Act 6): Travel to Stolen Sight (or refund to 0 before Trial 3 for Assassin swap!)."
+    },
+    {
+      "id": "AscendancyShadow2Notable5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "3rd Ascendancy (Act 6): Stolen Sight (needs non-stealth Blind via Flash Grenade / Kulemak ring / off-skill Surprise Attack)."
+    },
+    {
+      "id": "AscendancyShadow2Small7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "4th Ascendancy (Maps Lv 75+): Travel to Perfect Crime."
+    },
+    {
+      "id": "AscendancyShadow2Notable7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "4th Ascendancy (Maps Lv 75+): Perfect Crime capstone."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemViperStrike",
+      "level_interval": [
+        1,
+        20
+      ],
+      "additional_text": "Act 1 Set II Dagger carry until Expert Planning (Act 2). Uses default 2 support sockets (0 Jewellers).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            1,
+            20
+          ],
+          "additional_text": "Default Socket 1 (T1 Str Brutality I): extra Phys with no Chaos penalty."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            1,
+            20
+          ],
+          "additional_text": "Default Socket 2 (T1 Dex Rapid Attacks I): move to Shrapnel Trap in Act 2."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemFreezingTrap",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Set I Main Clear + Boss Freeze (2 supp Acts 1-2 -> #1 Lesser Jeweller Act 3 -> #1 Greater Act 5). Extracts Shrapnel Impales into Ice Fragments (never Brutality).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearm",
+          "level_interval": [
+            1,
+            54
+          ],
+          "additional_text": "Default Socket 1 (Lv1, T1 Dex Rearm I 25%): upgrade to Rearm II at Lv55."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+          "level_interval": [
+            55,
+            100
+          ],
+          "additional_text": "Default Socket 1 upgrade (Lv55, T5 Dex Rearm II): 35% surpassing rearm."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIceBite",
+          "level_interval": [
+            1,
+            32
+          ],
+          "additional_text": "Default Socket 2 (Lv1, T1 Int Ice Bite I): +25% Gain as Cold on Freeze, +50% duration vs Uniques."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIceBiteTwo",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "Default Socket 2 upgrade (Lv33+, T3 Int Ice Bite II): stronger Cold Gain on Freeze."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "#1 Lesser Jeweller (Act 3, T2 Str Elemental Armament II): 25% more Elemental Attack damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+          "level_interval": [
+            45,
+            100
+          ],
+          "additional_text": "#1 Greater Jeweller (Act 5, T2 Int): penetrates 30% Elemental Resistance."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeepFreeze",
+          "level_interval": [
+            65,
+            100
+          ],
+          "additional_text": "Perfect Jeweller (Maps Lv65+, Deep Freeze): extends Freeze window for full 4x Concussive + Detonate dump."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "SET II DAGGER ONLY: 9.0s CD dash + +1 Trap CD reset (CDs pause in Stealth — break Stealth immediately!). Default 2 sockets Acts 1-3; #4 Lesser Jeweller in Act 4.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 1 (Lv1, T1 Dex): +10 Darkness when entering Stealth."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSecondWind",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 2 (Lv16+, T2 Dex Second Wind I): doubles Shroud CD uses for multiple boss resets."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuity",
+          "level_interval": [
+            41,
+            44
+          ],
+          "additional_text": "#4 Lesser Jeweller (Act 4 Lv41, T3 Dex -> 3rd support): 30% CDR."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            45,
+            100
+          ],
+          "additional_text": "#4 Lesser Jeweller upgrade (Lv45+, T4 Dex): 40% CDR."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemConcussiveTrap",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Tier III (Lv6, Set I): PRIMARY BOSS PAYOFF (Icy Blast deals 459-566% weapon dmg on Frozen targets — hits 4x w/ Specialty Sapper!). #2 Lesser Jeweller in Act 3.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 1 (Lv6, T1 Int Concentrated Area): 30% more Area Damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            6,
+            15
+          ],
+          "additional_text": "Default Socket 2 early (Lv6, T1 Str Elemental Armament I): 20% more Elemental Attack damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 2 upgrade (Lv16+, T2 Str Elemental Armament II): 25% more Elemental Attack damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+          "level_interval": [
+            25,
+            32
+          ],
+          "additional_text": "#2 Lesser Jeweller (Act 3 Lv25-32 -> 3rd support, Elemental Focus): pure Cold/Ele burst on Frozen boss."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDeliberation",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "#2 Lesser Jeweller upgrade (Lv33+, T3 Dex Deliberation) or Biting Frost: 20% more Damage."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemHeft",
+          "level_interval": [
+            45,
+            100
+          ],
+          "additional_text": "Greater Jeweller (Act 5 Lv45+, T1 Str -> 4th support): +max Phys hit."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemFrostBomb",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Boss Debuff (E, Set I): 30-50% Elemental Exposure (up to 65% w/ Potent Exposure). Keep gem leveled for boss level cap!",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemStripAway",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 1 (T2 Int Potent Exposure): 30% increased Exposure effect."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            14,
+            32
+          ],
+          "additional_text": "Default Socket 2 (T1 Int Magnified Area I): larger Exposure pulse radius."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "Default Socket 2 upgrade (Lv33+, T3 Int): +45% AoE."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemFreezingMark",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Tier VII Boss Debuff (R, Set I): +28-35% more Freeze buildup + grants 30% of damage Gained as Cold for 10s when boss Freezes.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 1 (T1 Int Prolonged Duration I): extends Freezing Mark & +30% Cold buff."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Tier VII Boss Curse (Extra bind, Set I): -46% to -59% Elemental Resistances. Keep gem leveled for boss cap; cast on bosses only!",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 1 (T1 Str Efficiency I): 30% less Mana Cost on boss curse!"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "30 Spirit (Act 1 Freythorn): ENABLE ON BOTH SET I & II! Default 2 sockets Acts 1-2; #3 Lesser Jeweller in Act 3.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            10,
+            32
+          ],
+          "additional_text": "Default Socket 1 (Lv10, T1 Int Magnified Area I): +35% shatter AoE."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "Default Socket 1 upgrade (Lv33+, T3 Int): +45% shatter AoE."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 2 (Lv16+, T2 Int): penetrates 30% Ele Res."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemElementalFocus",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "#3 Lesser Jeweller (Act 3 Lv33, T3 Int -> 3rd support): 25% more Ele Dmg."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemScrapCollector",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "30 Spirit (Activate @ 60 Spirit Act 3 Azak Bog, ENABLE SET I+II!): Default 2 support sockets.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemDissipate",
+          "level_interval": [
+            28,
+            32
+          ],
+          "additional_text": "Default Socket 1 (T2 Int Harmonic Remnants I): +40% Remnant pickup range."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDissipateTwo",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "Default Socket 1 upgrade (Lv33+, T3 Int): +60% Remnant pickup range."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemAdditionalRemnant",
+          "level_interval": [
+            28,
+            44
+          ],
+          "additional_text": "Default Socket 2 (T2 Int Abundant Remnants I): 25% extra Remnant."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemAdditionalRemnantTwo",
+          "level_interval": [
+            45,
+            100
+          ],
+          "additional_text": "Default Socket 2 upgrade (Lv45+, T4 Int): 35% extra Remnant."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemFireTrap",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Optional Fire Swap (Tier V Lv14, Set I): Do not spend core #1-#3 Lesser Jewellers here; Cold Payoff outperforms at Lv25-40.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearm",
+          "level_interval": [
+            14,
+            54
+          ],
+          "additional_text": "Default Socket 1 (Lv14, T1 Dex Rearm I 25%): upgrade to Rearm II at Lv55 (T5)."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+          "level_interval": [
+            55,
+            100
+          ],
+          "additional_text": "Default Socket 1 upgrade (Lv55, T5 Dex Rearm II): 35% surpassing rearm."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 2 (Lv14+, T1 Int Concentrated Area): 30% more Area Damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Optional 3rd support (T2 Int): penetrates 30% Ele Res."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChainReaction",
+          "level_interval": [
+            52,
+            100
+          ],
+          "additional_text": "Optional 4th support (T3 Dex): +10% more Dmg per Stealth-break Trap."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemExcision",
+          "level_interval": [
+            65,
+            100
+          ],
+          "additional_text": "Optional 5th support (Maps Lv65+): boss detonation burst."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPoisonTrap",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Optional Poison Swap (Tier VII Lv22, Set I): Warning — Deadly Poison I gives 25% less Hit Damage; do not spend core #1-#3 Lesser Jewellers here.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyPoison",
+          "level_interval": [
+            22,
+            44
+          ],
+          "additional_text": "Default Socket 1 (Lv22, T2 Dex Deadly Poison I): 75% more Poison Magnitude."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+          "level_interval": [
+            45,
+            100
+          ],
+          "additional_text": "Default Socket 1 upgrade (Lv45+, T4 Dex Deadly Poison II): 100% more Poison Magnitude."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+          "level_interval": [
+            22,
+            32
+          ],
+          "additional_text": "Default Socket 2 (Lv22, T1 Dex Swift Affliction I): 30% more DoT damage."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "Default Socket 2 upgrade (Lv33+, T3 Dex Swift Affliction II): 30% more DoT, less penalty."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloudOfVipers",
+          "level_interval": [
+            41,
+            100
+          ],
+          "additional_text": "Optional 3rd support (T3 Dex): gas clouds spawn biting vipers."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCalculatedTraps",
+          "level_interval": [
+            55,
+            100
+          ],
+          "additional_text": "Optional 4th support (T4 Int): 15% more Trap Damage."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "30 Spirit (Act 3+ Optional Poison swap, ENABLE SET I+II!): Default 2 support sockets.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            28,
+            32
+          ],
+          "additional_text": "Default Socket 1 (T1 Int Magnified Area I): +35% spread AoE."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            33,
+            100
+          ],
+          "additional_text": "Default Socket 1 upgrade (Lv33+, T3 Int): +45% spread AoE."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBurstingPlague",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 2 (T2 Dex): Plague Burst on poisoned kill."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGrimBargain",
+      "level_interval": [
+        51,
+        100
+      ],
+      "additional_text": "60 Spirit (Turn on @ 100 Spirit Act 5 Blighted Crypt, ENABLE SET I+II!): Default 2 support sockets.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarity",
+          "level_interval": [
+            51,
+            100
+          ],
+          "additional_text": "Default Socket 1 (Clarity I): Mana Regen boost."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecision",
+          "level_interval": [
+            51,
+            100
+          ],
+          "additional_text": "Default Socket 2 (Precision I): Accuracy boost for Traps."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemDetonate",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Tier IX (Lv31, Set I): HAS NO SUPPORT SOCKETS in 1.0 (0 Jewellers needed!). Fires placed traps in order.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemElectrocutionTrap",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Tier IX (Lv31, Set I): Default 2 sockets Act 3; #5 Lesser Jeweller in Act 4.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemElectrocute",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 1 (Lv31, T2 Dex): Electrocute no longer prevents Shock in 1.0."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemInnervate",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Default Socket 2 (Lv31, T2 Int): extra Lightning damage on Shock kill."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemNeuralOverload",
+          "level_interval": [
+            42,
+            100
+          ],
+          "additional_text": "#5 Lesser Jeweller (Act 4 Lv42, T3 Dex -> 3rd support): Electrocutes Primed enemies on Hit."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemNullTrap",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "Tier XI (Lv41, Set I): Spawns 5 Darkness Remnants. Default 2 sockets -> #6 Lesser Jeweller in Act 4.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+          "level_interval": [
+            41,
+            100
+          ],
+          "additional_text": "Default Socket 1 (Lv41, T3 Int Chaos Attunement): +20% Extra Chaos."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            41,
+            100
+          ],
+          "additional_text": "Default Socket 2 (Lv41, T3 Int Magnified Area II): +45% AoE."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearm",
+          "level_interval": [
+            43,
+            54
+          ],
+          "additional_text": "#6 Lesser Jeweller (Act 4 Lv43 -> 3rd support): 25% rearm until Lv55."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+          "level_interval": [
+            55,
+            100
+          ],
+          "additional_text": "#6 Lesser Jeweller upgrade (Lv55, T5 Dex): 35% rearm."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemContingencyPlan",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "Tier XI (Lv41, Set I): 6s Burst Buff (+1 Trap, +4 Limit, CDR). Default 2 support sockets.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuity",
+          "level_interval": [
+            41,
+            44
+          ],
+          "additional_text": "Default Socket 1 (Lv41, T3 Dex Cooldown Recovery I): 30% CDR."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            45,
+            100
+          ],
+          "additional_text": "Default Socket 1 upgrade (Lv45+, T4 Dex Cooldown Recovery II): 40% CDR."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            41,
+            100
+          ],
+          "additional_text": "Default Socket 2 (Lv41, T3 Str Prolonged Duration II): +35% Buff Duration."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemClusterTrap",
+      "level_interval": [
+        52,
+        100
+      ],
+      "additional_text": "Tier XIII (Lv52, Set I): Endgame carry (Lesser -> Greater Jeweller in Act 5-6).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            52,
+            100
+          ],
+          "additional_text": "Default Socket 1 (Lv52, T2 Str): +30% Extra Physical Damage."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearm",
+          "level_interval": [
+            52,
+            54
+          ],
+          "additional_text": "Default Socket 2 (Lv52, T1 Dex): 25% rearm until Lv55."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRearmTwo",
+          "level_interval": [
+            55,
+            100
+          ],
+          "additional_text": "Default Socket 2 upgrade (Lv55, T5 Dex): 35% surpassing rearm."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChainReaction",
+          "level_interval": [
+            52,
+            100
+          ],
+          "additional_text": "Lesser Jeweller (Lv52 -> 3rd support, T3 Dex): +10% more Damage per Stealth-break Trap."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCalculatedTraps",
+          "level_interval": [
+            54,
+            100
+          ],
+          "additional_text": "Greater Jeweller (Lv54 -> 4th support, T4 Int): 15% more Trap Damage."
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "SET I TRAP WEAPON (Shrapnel Trap = 0 mana! Link Brutality I + Rearm I for massive Phys Impales). Avoid +3 all Trap Skills early if mana is tight (or stack 70+ INT + magic Colossal Mana Flask). Bases: Urn (Lv16) -> Bladed (Lv26, 14% Crit) -> Spike (Lv33, +1 Impale). Socket 2x flat Ele runes on Lv11-16 bases."
+    },
+    {
+      "inventory_id": "Weapon2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "SET II DAGGER(S) (for Shroud dash + Stealth). Act 1: Viper Strike + Brutality I + Rapid Attacks I. Act 2+: Shroud ONLY (+Conceal + Second Wind I + CDR). Best Assassin Shadow-Clone swap @ Lv52 (or early @ Lv33): save Dual Mail Breaker (Lv45) / Kris (Lv49) / Charged Dirk (Lv58) w/ %IPD + Flat Phys/Light + Melee Lvls + Mana Leech."
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "EV / ES Hood: Maximum Life + Dual/Tri Elemental Res + Crit / Accuracy + Rarity."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "EV + ES Chest: Maximum Life + Spirit (goal 100+ Spirit post-Act 5 Blighted Crypt +40) + Dual/Tri Resistances."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "1.0 CRIT SLOT! Priority: Flat Phys/Cold/Fire Attack Damage + Global Critical Hit Chance + Attack/Skill Speed + Life + Res."
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Movement Speed #1 (10% Act 1 -> 15% Act 2 -> 25-35% Endgame) + Maximum Life + Resistances."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "+Spirit / +All Skill Levels / Life / Elemental Res / Attributes (watch STR/INT/DEX for Blue/Red supports)."
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Attack Damage (Phys/Cold/Fire — huge for Traps!) + Maximum Life + Elemental Resistances."
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Attack Damage + Maximum Life + Elemental Res (cap 75% per Act penalty)."
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Life + Dual Res + +Charm Slots (1 base + 5 unlocked = 6 Charms max in 1.0: Act 2 Valley of Titans + Belt/campaign). Keep +5% Max Life in Act 5 The Cisterns."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Life Flask: Instant / Increased Recovery Rate + Bleed/Corrupted Blood removal."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "NEVER use a white Mana Flask! Upgrade every tier (Lv 16/23/30 Colossal/40) and roll Increased Amount Recovered (+40%+) + Gains Charges/s."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "6-Charm Progression Slots 1-3: #1 Thawing Charm (Lv12 Freeze Immune) -> #2 Stone Charm (Stun Immune) -> #3 Staunching Charm (Lv18 Bleed Immune)."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        18,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "6-Charm Progression Slots 4-6: #4 Dousing Charm (Lv32 Ignite Immune) -> #5 Grounding Charm (Lv32 Shock Immune) -> #6 Amethyst / Golden / Chaos Charm (Endgame)."
+    }
+  ]
+}

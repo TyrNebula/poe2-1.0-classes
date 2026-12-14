@@ -1,0 +1,1026 @@
+{
+  "name": "Ranger 1.0 - Poison Pathfinder (Poisonburst / Gas Arrow -> Voltaxic Crossover)",
+  "author": "PoE2-Companion",
+  "link": "",
+  "description": "PoE 2 Patch 1.0.0 Conquerors of Wraeclast S-Tier Starter: Poisonburst Arrow + Gas Arrow + Vine Arrow Pathfinder leveraging 1.0 doubled 4s Poison duration, buffed Running Assault (40% less MS penalty), Sustainable Practices (60% EV->Ele DR), and Voltaxic Rift Lightning->Chaos crossover.",
+  "ascendancy": "Ranger3",
+  "passives": [
+    {
+      "id": "evasion11",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity25",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity24_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity23_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranger_huntress_notable1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Core Lv5: Blur (+4% MS, +20% Evasion, +10 Dex)"
+    },
+    {
+      "id": "flasks19_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "flasks21",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Path notable: Combat Alchemy"
+    },
+    {
+      "id": "flasks20_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Core Lv8: Honed Instincts (+10% Proj Speed, +6% Attack Speed)"
+    },
+    {
+      "id": "projectiles16",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "projectiles23",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Clean Shot (+15% Pierce, +15% Proj Damage)"
+    },
+    {
+      "id": "flasks22",
+      "level_interval": [
+        8,
+        100
+      ]
+    },
+    {
+      "id": "flasks24",
+      "level_interval": [
+        8,
+        100
+      ],
+      "additional_text": "Cautious Concoctions (+15% Flask Duration & Charges)"
+    },
+    {
+      "id": "dexterity22",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "dexterity21",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "dexterity20",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "attributes29",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "dexterity34",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "poison3",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "poison19",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "poison28",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "Lasting Toxins (+40% Poison Duration, +10% Skill Duration)"
+    },
+    {
+      "id": "dexterity19",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "dexterity36",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "dexterity38",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "dexterity40",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "dexterity42",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "poison33",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "poison32",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "poison29",
+      "level_interval": [
+        20,
+        100
+      ],
+      "additional_text": "Low Tolerance (+60% Poison Magnitude vs unpoisoned targets)"
+    },
+    {
+      "id": "poison37",
+      "level_interval": [
+        24,
+        100
+      ]
+    },
+    {
+      "id": "poison30",
+      "level_interval": [
+        24,
+        100
+      ],
+      "additional_text": "Stacking Toxins (+1 Poison Stack on targets)"
+    },
+    {
+      "id": "evasion4",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "evasion39",
+      "level_interval": [
+        28,
+        100
+      ],
+      "additional_text": "Catlike Agility (+25% Evasion, +40% on Dodge Roll)"
+    },
+    {
+      "id": "dexterity31",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "ranged1",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "ranged2",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "ranged4",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "ranged31",
+      "level_interval": [
+        32,
+        100
+      ],
+      "additional_text": "Careful Aim (+15% Accuracy, +20% Proj Damage)"
+    },
+    {
+      "id": "attributes36",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "dexterity12_",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "dexterity54",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "dexterity55",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "poison39_",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "poison40",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "poison41",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Toxic Sludge (+40% Poison Duration vs Slowed enemies)"
+    },
+    {
+      "id": "dexterity41",
+      "level_interval": [
+        44,
+        100
+      ]
+    },
+    {
+      "id": "dexterity59",
+      "level_interval": [
+        44,
+        100
+      ]
+    },
+    {
+      "id": "dexterity106",
+      "level_interval": [
+        44,
+        100
+      ]
+    },
+    {
+      "id": "dexterity102",
+      "level_interval": [
+        44,
+        100
+      ],
+      "additional_text": "Path notable: Proficiency"
+    },
+    {
+      "id": "dexterity110",
+      "level_interval": [
+        44,
+        100
+      ]
+    },
+    {
+      "id": "evasion26",
+      "level_interval": [
+        44,
+        100
+      ]
+    },
+    {
+      "id": "evasion33",
+      "level_interval": [
+        44,
+        100
+      ],
+      "additional_text": "Beastial Skin (100% increased Evasion from Body Armour)"
+    },
+    {
+      "id": "evasion16",
+      "level_interval": [
+        50,
+        100
+      ]
+    },
+    {
+      "id": "evasion32",
+      "level_interval": [
+        50,
+        100
+      ],
+      "additional_text": "Enhanced Reflexes (+20% Evasion, Deflection = 5% Evasion)"
+    },
+    {
+      "id": "attributes22_",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "attributes35",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "attributes75",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "poison24_",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "poison22",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "poison25",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "poison27",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "Leeching Toxins (+30% Poison Magnitude, recover 3% Life/Mana on kill)"
+    },
+    {
+      "id": "attributes26",
+      "level_interval": [
+        62,
+        100
+      ]
+    },
+    {
+      "id": "attributes27",
+      "level_interval": [
+        62,
+        100
+      ]
+    },
+    {
+      "id": "attributes34",
+      "level_interval": [
+        62,
+        100
+      ]
+    },
+    {
+      "id": "dexterity48",
+      "level_interval": [
+        62,
+        100
+      ]
+    },
+    {
+      "id": "poison7",
+      "level_interval": [
+        62,
+        100
+      ]
+    },
+    {
+      "id": "poison2",
+      "level_interval": [
+        62,
+        100
+      ]
+    },
+    {
+      "id": "poison4",
+      "level_interval": [
+        62,
+        100
+      ]
+    },
+    {
+      "id": "poison9",
+      "level_interval": [
+        62,
+        100
+      ],
+      "additional_text": "Escalating Toxins (ramping Poison Duration per recent poison)"
+    },
+    {
+      "id": "poison10",
+      "level_interval": [
+        68,
+        100
+      ]
+    },
+    {
+      "id": "poison12",
+      "level_interval": [
+        68,
+        100
+      ]
+    },
+    {
+      "id": "poison11",
+      "level_interval": [
+        68,
+        100
+      ]
+    },
+    {
+      "id": "poison16",
+      "level_interval": [
+        68,
+        100
+      ],
+      "additional_text": "Building Toxins (+1 Poison Stack on targets)"
+    },
+    {
+      "id": "dexterity52",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "dexterity51",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "heralds12_",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "heralds10",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "heralds20",
+      "level_interval": [
+        74,
+        100
+      ],
+      "additional_text": "Agonising Calamity (+40% Chaos Damage with Herald of Plague)"
+    },
+    {
+      "id": "bow5",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow15",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow16",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow17",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow4",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow18",
+      "level_interval": [
+        80,
+        100
+      ],
+      "additional_text": "Pierce the Heart (Arrows pierce an additional target)"
+    },
+    {
+      "id": "AscendancyRanger3Start",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Pathfinder Ascendancy Start"
+    },
+    {
+      "id": "AscendancyRanger3Small3",
+      "level_interval": [
+        22,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable1_",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "ASC 1 (Act 2): Running Assault \u2014 1.0 buffed 40% less MS penalty while shooting + Sprint Heavy Stun immunity"
+    },
+    {
+      "id": "AscendancyRanger3Small1",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable4",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "ASC 2 (Act 3): Overwhelming Toxicity \u2014 DOUBLE max Poison stacks (pairs w/ 1.0 4s base Poison)"
+    },
+    {
+      "id": "AscendancyRanger3Small5",
+      "level_interval": [
+        55,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable5",
+      "level_interval": [
+        55,
+        100
+      ],
+      "additional_text": "ASC 3: Sustainable Practices \u2014 1.0 buffed 60% of Evasion grants Elemental Damage Reduction"
+    },
+    {
+      "id": "AscendancyRanger3Small4",
+      "level_interval": [
+        70,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable2",
+      "level_interval": [
+        70,
+        100
+      ],
+      "additional_text": "ASC 4: Relentless Pursuit (Slow immunity) OR swap to Enduring Elixirs for life-flask immortality"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemPoisonBurstArrow",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Main Map Clear (Lv1+): 1.0 Poison base duration doubled (2s -> 4s)! Proliferates huge area poison.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBurstingPlague",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Bursting Plague (corpse/kill poison explosion)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemScattershot",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Multishot I (extra arrows for wide coverage)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyPoison",
+          "level_interval": [
+            10,
+            100
+          ],
+          "additional_text": "Deadly Poison I (+More Poison Magnitude)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemComorbidity",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Escalating Poison (+1 Poison Stack on enemy)"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemGasArrow",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Boss & Rare Cloud DoT (Lv14+): 1.0 buffed base attack damage; stacks fast poisons with Overwhelming Toxicity.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCorrosion",
+          "level_interval": [
+            14,
+            100
+          ],
+          "additional_text": "Corrosion (Armour Break from Poison)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyPoisonTwo",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Deadly Poison II (+More Poison Magnitude)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            14,
+            100
+          ],
+          "additional_text": "Rapid Attacks I (+Attack Speed)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Chaos Attunement (+Extra Chaos Damage for Poison)"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemVineArrow",
+      "level_interval": [
+        6,
+        100
+      ],
+      "additional_text": "Boss Slow + Chaos Pods: Slows bosses & triggers Toxic Sludge (+40% Poison Duration vs Slowed).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            6,
+            100
+          ],
+          "additional_text": "Magnified Area I"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemWitheringTouch",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Withering Touch (applies Wither stacks = 5% DoT taken per stack in 1.0)"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemToxicGrowth",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Burst Pustules: Shoot pustules with Poisonburst/Gas Arrow to pop massive boss burst.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Concentrated Area"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
+      "level_interval": [
+        10,
+        100
+      ],
+      "additional_text": "Core Spirit Buff (30 Spirit): Spreads your strongest Poison on kill + enables Agonising Calamity (+40% Chaos Dmg).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Magnified Area II"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Core Spirit Defense (30 Spirit): Powers Sustainable Practices (60% EV -> Elemental DR).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalism",
+          "level_interval": [
+            14,
+            100
+          ],
+          "additional_text": "Cannibalism I"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Boss Curse: Lowers enemy Chaos Resistance to scale Poison ticks.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Prolonged Duration I"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPlagueBearer",
+      "level_interval": [
+        31,
+        100
+      ],
+      "additional_text": "Optional Clear Nova: Stores excess poison damage and unleashes a burst nova.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "BOW: High Physical DPS Bow (+Flat Phys + % Phys + Attack Speed) OR Endgame VOLTAXIC RIFT (converts Lightning -> Chaos for Poison!)."
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "QUIVER (Toxic / Broadhead / Penetrating): Flat Phys (or Lightning w/ Voltaxic) + Bow Damage + Attack Speed + Proj Speed."
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "EVASION HELM: High Life + Chaos/Ele Resistances + Evasion."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "HIGH EVASION (pairs w/ Beastial Skin + Sustainable Practices 60% EV-to-Ele DR): Life + Tri-Res + Spirit."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "GLOVES: Flat Physical Damage to Attacks + Attack Speed + Life + Resistances."
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "BOOTS: Movement Speed #1 (10% -> 20-35%, feels like zoomy turret w/ Running Assault 40% less MS penalty) + Life + Res."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "AMULET: +Projectile Skill Levels / +Spirit / Life / Chaos & Ele Res."
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "RING 1: Flat Physical Attack Damage + Life + Resistances."
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "RING 2: Flat Physical Attack Damage + Life + Resistances."
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "BELT: Extra Charm Slots (up to 6 in 1.0!) + Flask Charges Gained + Life + Res."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "LIFE FLASK: High Recovery + Bleed Immunity (1.0 Flask passives buffed 2x-2.5x!)."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "MANA FLASK: Charges gained / Recovery for Gas Arrow & Vine Arrow spam."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "CHARM 1: Freeze Immunity (Thawing Charm)."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        12,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "CHARM 2-6: Stun / Poison / Ignite / Shock Charms."
+    }
+  ]
+}

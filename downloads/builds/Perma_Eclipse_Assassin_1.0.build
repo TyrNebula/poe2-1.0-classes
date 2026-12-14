@@ -1,0 +1,1141 @@
+{
+  "name": "NebulaShadows Assassin (Build 2/2: Lv 52+ Eclipse/Nightmare)",
+  "author": "TyrNebula / PoE2-Companion 1.0",
+  "link": "https://poe.ninja/poe2/profile/TyrNebula-8728/pl89356/character/NebulaShadows",
+  "description": "Build 2/2 (Lv 52 Act 5 Shadow-Clone Assassin swap \u2014 right BEFORE Trial 3): refund all 4 Infiltrator points to 0 before Trial 3 -> clear Trial 3 -> pick Assassin (First Blood -> Dark Fortune -> Into the Shadows, 6 pts in 1 run!). 100 Spirit from Blighted Crypt (Grim Bargain 60 + Jagged Edge 30), Dual Rare Daggers (Mail Breaker / Phantom Kris / Charged Dirk w/ 5-8% Phys Mana Leech). Based on 256-player Patch 1.0 poe.ninja Eclipse/Nightmare consensus.",
+  "ascendancy": "Shadow1",
+  "passives": [
+    {
+      "id": "attack_speed25",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed27",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "10% increased Attack Damage (optimal Crit path to Nimble Hands)."
+    },
+    {
+      "id": "criticals14",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "+15% Critical Damage Bonus (optimal path to Nimble Hands)."
+    },
+    {
+      "id": "criticals15",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "+15% Critical Damage Bonus (optimal path to Nimble Hands)."
+    },
+    {
+      "id": "shadow_monk_notable1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[1/19] Nimble Hands (Shadow override): +8% Skill Speed, +5 Dex/Int."
+    },
+    {
+      "id": "intelligence5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "intelligence9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "intelligence10",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "dexterity6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "dexterity5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "energy_shield_recovery5",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "energy_shield_recovery12",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[2/19] From the Shadows (Shadow override, 87% ladder): +30% Ambushing Skill Dmg, +30% EV if Stealth broke Recently, +6% MS in Stealth."
+    },
+    {
+      "id": "attack_speed47",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed37",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[3/19] Careful Planning (Shadow override, 35% ladder): +5% Skill Speed, +15% Cooldown Recovery Rate."
+    },
+    {
+      "id": "criticals12",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals3",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[4/19] Assassinate (Shadow override): +10% Crit Chance vs Low Life, +20% Crit Dmg Bonus, Recover 10 Mana on Crit Kill."
+    },
+    {
+      "id": "attack41__",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack42",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack44",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack45",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[5/19] Concussive Attack (96% ladder): +25% Attack Damage, +15% Stun Buildup."
+    },
+    {
+      "id": "shadow_stealth7",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth8",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[6/19] Eye for Trouble (73% ladder): +30% Damage & +30% Flask Charges gained vs High Alert."
+    },
+    {
+      "id": "dexterity10",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "dexterity11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "attack13_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack14",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack16",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[7/19] Blinding Strike (49% ladder): +20% Attack Damage, +10% Stun Buildup, +10% Blind Effect."
+    },
+    {
+      "id": "attributes28",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "intelligence7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "attack22",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed5",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed30",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[8/19] Tenfold Attacks (32% ladder): +4% Attack Speed (+6% if Hit Recently), +10 Strength."
+    },
+    {
+      "id": "area_attacks44",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks47",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks48",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks58",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[9/19] Dizzying Sweep (52% ladder): +20% Attack Area Damage, +10% Attack AoE."
+    },
+    {
+      "id": "attack24",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack27",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[10/19] Killer Instinct: +40% Attack Damage on Full Life / +60% on Low Life."
+    },
+    {
+      "id": "attributes41",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "intelligence25",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "dexterity9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "dexterity7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "shadow_stealth21",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth12",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth11",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth4",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[11/19] Dissimulation (50% ladder): +1 Shade Limit, Shades +25% max Life, +15% Light Radius."
+    },
+    {
+      "id": "dexterity44",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "dexterity43",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "attributes75",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "shadow_impale18",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_impale24",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth20",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[12/19] Deceptive Coin: +1 Shade Limit, 25% chance Enemy Hits on you are Unlucky."
+    },
+    {
+      "id": "shadow_stealth24",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth22_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth23_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "shadow_stealth6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[13/19] A Debt to Darkness: +5 Max Darkness, +20% Shade Duration."
+    },
+    {
+      "id": "intelligence66",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "criticals10",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals45",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals29",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[15/19] Oath of the Brotherhood: Collect all Remnants in Presence when Stealth breaks; +20% Remnant effect."
+    },
+    {
+      "id": "criticals13",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals18",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "criticals50",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[14/19] Silent Steps: +40% Crit Dmg Bonus with Ambushing Skills, +8% MS in Stealth."
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "attack_speed57",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed59",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed60_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[16/19] Agile Succession (12% ladder): +6% Attack Speed, +30% Evasion if Hit Recently."
+    },
+    {
+      "id": "dexterity46",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "dagger4",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dagger7",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dagger6",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dagger5",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dagger13",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dagger15",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dagger14",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dagger17",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[17/19] Blighted Blade (11% ladder): 50% Wither 4s on Hit with Ambushing Dagger Skills."
+    },
+    {
+      "id": "dexterity40",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Pick +5 DEX/INT to meet Dagger & Lv52 Eclipse/Nightmare reqs (~35 STR for Brutality II / Heft)."
+    },
+    {
+      "id": "evasion_and_energy_shield24",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "evasion_and_energy_shield23",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "evasion_and_energy_shield25",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[18/19] Subterfuge Mask: +1 Evasion Rating per 1 Item Energy Shield on Equipped Helmet."
+    },
+    {
+      "id": "evasion_and_energy_shield5",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "evasion_and_energy_shield8",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "evasion_and_energy_shield22",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "evasion_and_energy_shield11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[19/19] Spectral Ward: +1 Max Energy Shield per 12 Item Evasion on Equipped Body Armour."
+    },
+    {
+      "id": "AscendancyShadow1Small7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "1st Trial 3 Swap (Pts 1-2): Darkness Effect travel to First Blood."
+    },
+    {
+      "id": "AscendancyShadow1Notable6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "1st Trial 3 Swap (Pts 1-2): First Blood (50-70% ladder) \u2014 Grants Bloodstalker!"
+    },
+    {
+      "id": "AscendancyShadow1Small5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "2nd Trial 3 Swap (Pts 3-4): Ambush Damage (+20%) travel to Dark Fortune."
+    },
+    {
+      "id": "AscendancyShadow1Notable8",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "2nd Trial 3 Swap (Pts 3-4): Dark Fortune \u2014 3 Darkness/s + Shadowcloak (powers Perma-Eclipse!)."
+    },
+    {
+      "id": "AscendancyShadow1Small9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "3rd Trial 3 Swap (Pts 5-6): Movement Speed while Stealthed travel to Into the Shadows."
+    },
+    {
+      "id": "AscendancyShadow1Notable7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "3rd Trial 3 Swap (Pts 5-6): Into the Shadows \u2014 Grants Veil of Night / Elusive Shade!"
+    },
+    {
+      "id": "AscendancyShadow1Small1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "4th Trial 4 (Pts 7-8): Crit Dmg Bonus vs Unique travel to Reaper's Touch."
+    },
+    {
+      "id": "AscendancyShadow1Notable1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "4th Trial 4 (Pts 7-8): Reaper's Touch (+15% more Dmg vs Rare/Unique + infinite cull; alt: Prospero's Blade 66% ladder once you farm strong Prospero's Coins!)."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemEclipse",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Q (Tier XIII Lv52): Perma-Eclipse buff \u2014 consumes Darkness & Bloodstalker for continuous Ambush/Shade resets.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemGloriousCarnage",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core Socket 1 (100% poe.ninja): Glorious Carnage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core Socket 2 (75% poe.ninja): Efficiency II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core Socket 3 (38% poe.ninja): Rapid Casting II."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemShadowAssault",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "LMB: Main Shadow-Clone dashing clear & single-target barrage.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCrescendoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 1 (74% poe.ninja): Crescendo II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 2 (55% poe.ninja): Rapid Attacks II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 3 (39% poe.ninja): Concentrated Area."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 4 (35% poe.ninja): Close Combat I."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 5 (27% poe.ninja): Brutality II."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemNightmare",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "T (Tier XIII Lv52): Giant Shade boss nuke during Eclipse windows.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 1 (53% poe.ninja): Rapid Attacks II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 2 (29% poe.ninja): Brutality II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 3 (29% poe.ninja): Close Combat I."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemHeft",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 4: Heft (heavy Phys top-end)."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemImpale",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 5 (24% poe.ninja): Impale."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "E: Darkness finisher & AoE clear/burst dump after Shadow Assault.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 1 (47% poe.ninja): Brutality II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 2 (38% poe.ninja): Magnified Area II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 3 (28% poe.ninja): Rapid Attacks II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 4 (34% poe.ninja): Heavy Swing."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemShroud",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "RMB: Stealth dash + Shade spawner + Darkness generation.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemConceal",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 1 (75% poe.ninja): Conceal."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSecondWind",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 2: Second Wind I."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 3: Cooldown Recovery II."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBeguilingShades",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 4: Beguiling Shades."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGrimBargain",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "60 Spirit (Act 5 Blighted Crypt gives 100 Spirit!): 3 Darkness/s on Crit.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarity",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 1: Clarity I (Mana Regen)."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 2 (poe.ninja): Vitality II (Life Regen)."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemJaggedEdge",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "30 Spirit (90/100 Spirit reserved w/ Grim Bargain; 62-72% poe.ninja): Dagger damage & Crit scaling.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecision",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 1: Precision I (Accuracy / Crit consistency)."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSnipersMark",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "R (Bosses): Crit Multiplier & Mana Siphon via Mark of Siphoning II.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMarkOfSiphoningTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Socket 1: Mark of Siphoning II."
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Mainhand Dagger: Mail Breaker (Lv45) / Phantom Kris (Lv49) / Charged Dirk (Lv58) / Cinquedea. Roll %IPD + Flat Phys/Ele + 15%+ Base Crit + Atk Spd + +Melee Lvls + 5-8% Phys Mana Leech."
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Offhand Dagger: Dual Rare Dagger (same bases \u2014 %IPD + Flat Phys + Crit + Atk Spd + Mana on Kill / Mana Leech)."
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "High-ES Helmet (Subterfuge Mask gives +1 EV per 1 Helmet ES!) + Life + Cap Ele Res."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "High-Evasion Body Armour (Spectral Ward gives +1 Max ES per 12 Body EV!) + Life + Res + Spirit if needed."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Phys/Cold/Light to Attacks + Attack Speed + Crit Dmg/Chance + Life + Res."
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "25-30% Movement Speed + Life + Res (or unique Nightwalker boots for +2 Max Shades & Stealth MS)."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "+Level of all Melee Skills + Spirit + Crit + Life + Attributes/Res."
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Phys to Attacks + 5-8% Phys Mana Leech + Life + Res (cap 75%)."
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Flat Phys/Ele to Attacks + Life + Cap Ele Res + Mana/Attributes."
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Life + Cap Res + Flask/Charm Charges gained + 2nd Charm Slot unlocked."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Magic Colossal Life Flask: +% Amount Recovered + Instant/Charges."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "Magic Colossal Mana Flask: +40%+ Amount Recovered + Charges/s or -Charges used."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Thawing Charm (Anti-Freeze)."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "Stone Charm (Anti-Stun)."
+    }
+  ]
+}

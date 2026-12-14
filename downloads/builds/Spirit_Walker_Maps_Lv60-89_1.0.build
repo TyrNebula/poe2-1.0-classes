@@ -1,0 +1,1555 @@
+{
+  "name": "NebulaSlams 2/3: Maps Spear+Sceptre Hybrid (Lv 60-89 SSF)",
+  "author": "TyrNebula / PoE2-Companion 1.0",
+  "link": "",
+  "description": "Breakpoint 2/3 (Lv 60-89 Spear + Sceptre EV/Deflect/ES Hybrid, 0 Respec): keeps all 79 Breakpoint 1 nodes + adds EV/Deflect/ES scaling through Shimmering Mirage (108 main-tree passives + 8 Ascendancy points, NO CI yet). Trigger before dropping Shield: Trial 3 (The Mórrigan's Balance) + high-pDPS MH Spear/Mace + ~1,500+ Life & 6,000+ EV. Load NebulaSlams_3_Endgame_CI_Lv90+.build ONLY at 3,000-4,000+ ES.",
+  "ascendancy": "Huntress2",
+  "passives": [
+    {
+      "id": "AscendancyHuntress2Small3",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Shared Companion Damage: Companions deal 10% increased Damage; 10% increased Damage while your Companion is in your Presence"
+    },
+    {
+      "id": "AscendancyHuntress2Notable3",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[Asc 1/4 · Trial 1] Wild Protector: auto-5L @ Lv 65, auto-6L @ Lv 90 (no Jeweller Orbs)."
+    },
+    {
+      "id": "AscendancyHuntress2Small7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Life and Area: Companions have 10% increased Area of Effect; Companions have 15% increased maximum Life"
+    },
+    {
+      "id": "AscendancyHuntress2Notable7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[Asc 2/4 · Trial 2] The Natural Order: tame Unique Beasts (Mighty Silverfist, Act 3 Jungle Ruins)."
+    },
+    {
+      "id": "AscendancyHuntress2Small4",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Shared Companion Damage: Companions deal 10% increased Damage; 10% increased Damage while your Companion is in your Presence"
+    },
+    {
+      "id": "AscendancyHuntress2Notable4",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[Asc 3/4 · Trial 3] The Mórrigan's Balance: +60% MH weapon attack dmg to Companions."
+    },
+    {
+      "id": "AscendancyHuntress2Small8",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Spirit: +10 to Spirit"
+    },
+    {
+      "id": "AscendancyHuntress2Notable8",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[Asc 4/4 · Trial 4 Opt.] Idolatry: only if Ele Res caps past -4%/non-idol; else Spirit + MS minors."
+    },
+    {
+      "id": "evasion11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: +16 to Evasion Rating"
+    },
+    {
+      "id": "dexterity25",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity24_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity23_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity22",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity21",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity20",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "attributes29",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity34",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "attributes36",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity12_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity54",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity55",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity82_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity81",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "companions60",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Area Damage and Companion Area of Effect: 6% increased Area Damage; Companions have 10% increased Area of Effect"
+    },
+    {
+      "id": "companions61",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Area Damage and Companion Area of Effect: 6% increased Area Damage; Companions have 10% increased Area of Effect"
+    },
+    {
+      "id": "companions66",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[1/24] Bond of the Ape: +30% Companion AoE, +12% AoE."
+    },
+    {
+      "id": "dexterity52",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "companions67",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attack Damage and Companion Damage as Chaos: 6% increased Attack Damage; Companions gain 4% Damage as Extra Chaos Damage"
+    },
+    {
+      "id": "companions63",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attack Damage and Companion Damage as Chaos: 6% increased Attack Damage; Companions gain 4% Damage as Extra Chaos Damage"
+    },
+    {
+      "id": "companions62__",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attack Damage and Companion Damage as Chaos: 6% increased Attack Damage; Companions gain 4% Damage as Extra Chaos Damage"
+    },
+    {
+      "id": "companions52",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[2/24] Bond of the Mamba: +12% Companion extra Chaos dmg."
+    },
+    {
+      "id": "dexterity51",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "attributes10",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "companions10",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Damage: Companions deal 12% increased Damage"
+    },
+    {
+      "id": "companions11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Damage: Companions deal 12% increased Damage"
+    },
+    {
+      "id": "companions9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Damage: Companions deal 12% increased Damage"
+    },
+    {
+      "id": "companions18",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Damage: Companions deal 12% increased Damage"
+    },
+    {
+      "id": "companions2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[3/24] Inspiring Ally: Companion dmg increases also apply to you."
+    },
+    {
+      "id": "companions15",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Reservation: 8% increased Reservation Efficiency of Companion Skills"
+    },
+    {
+      "id": "companions1_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[4/24] Easy Going: +25% Companion Reservation Efficiency."
+    },
+    {
+      "id": "companions27",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Damage and Companion Damage: Companions deal 12% increased Damage; 10% increased Damage while your Companion is in your Presence"
+    },
+    {
+      "id": "companions25",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Ailment Threshold and Companion Resistance: 8% increased Elemental Ailment Threshold; Companions have +12% to all Elemental Resistances"
+    },
+    {
+      "id": "companions6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[5/24] Unspoken Bond: +30% Companion Ele & Chaos Res."
+    },
+    {
+      "id": "companions12",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Presence Area and Companion Area: 10% increased Presence Area of Effect; Companions have 10% increased Area of Effect"
+    },
+    {
+      "id": "companions5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[6/24] Long Distance Relationship: +30% Presence AoE, +15% Minion AoE."
+    },
+    {
+      "id": "passive_keystone_two_companions",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[7/24 · Trial 2] Trusted Kinship: 2 Companions + 30% more Companion Res Eff (take for Silverfist/Boar)."
+    },
+    {
+      "id": "attributes9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity80",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "attributes37",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity75",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity76",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "duelist_minions1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Damage and Companion Damage: Companions deal 12% increased Damage; 10% increased Damage while your Companion is in your Presence"
+    },
+    {
+      "id": "duelist_minions8",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Defences and Companion Life: Companions have 12% increased maximum Life; 10% increased Armour, Evasion and Energy Shield while your Companion is in your Presence"
+    },
+    {
+      "id": "duelist_minions11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[8/24] Sturdy Ally: Companions gain your STR (+15 STR)."
+    },
+    {
+      "id": "companions33",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Ailment Threshold and Companion Resistance: 8% increased Elemental Ailment Threshold; Companions have +12% to all Elemental Resistances"
+    },
+    {
+      "id": "companions4",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[9/24] Captivating Companionship: 5% hit dmg shifted to Companions, +20% AR/EV/ES in Presence."
+    },
+    {
+      "id": "attributes20-",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "attributes19",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity64",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "duelist_minions3_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Damage and Companion Life: Companions deal 12% increased Damage; Companions have 12% increased maximum Life"
+    },
+    {
+      "id": "duelist_minions4",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Damage and Companion Damage: Companions deal 12% increased Damage; 10% increased Damage while your Companion is in your Presence"
+    },
+    {
+      "id": "duelist_minions5_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Companion Damage and Companion Life: Companions deal 12% increased Damage; Companions have 12% increased maximum Life"
+    },
+    {
+      "id": "companions21",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[10/24] Sic 'Em: +60% Companion dmg vs Immobilised."
+    },
+    {
+      "id": "duelist_minions9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[11/24] Nourishing Ally: +20% Companion Life, +20% Life Recovery Rate in Presence."
+    },
+    {
+      "id": "dexterity85_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "companions41",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attack Damage and Companion Damage as Cold: 6% increased Attack Damage; Companions gain 2% Damage as Extra Cold Damage"
+    },
+    {
+      "id": "companions65",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attack Damage and Companion Damage as Cold: 6% increased Attack Damage; Companions gain 2% Damage as Extra Cold Damage"
+    },
+    {
+      "id": "companions64",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attack Damage and Companion Damage as Cold: 6% increased Attack Damage; Companions gain 2% Damage as Extra Cold Damage"
+    },
+    {
+      "id": "companions51",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[12/24] Bond of the Owl: +12% Companion extra Cold dmg, +10 INT."
+    },
+    {
+      "id": "dexterity50",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "evasion24_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "evasion27",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Evasion: 8% increased Evasion Rating; Gain Deflection Rating equal to 4% of Evasion Rating"
+    },
+    {
+      "id": "evasion22",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Evasion: 8% increased Evasion Rating; Gain Deflection Rating equal to 4% of Evasion Rating"
+    },
+    {
+      "id": "evasion32",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[13/24] Enhanced Reflexes: +20% EV, +5% EV as Deflection, +8% DEX."
+    },
+    {
+      "id": "evasion16",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "evasion26",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "evasion33",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[14/24] Beastial Skin: +100% EV from Body Armour."
+    },
+    {
+      "id": "evasion8",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "evasion15",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "evasion6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[15/24] Escape Strategy: +100% EV if Hit Recently (-30% if not)."
+    },
+    {
+      "id": "evasion10",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "evasion7_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[16/24] Careful Consideration: +100% EV if NOT Hit Recently (-30% if Hit)."
+    },
+    {
+      "id": "evasion17_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "evasion31",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[17/24] Escape Velocity: +3% MS, +30% EV."
+    },
+    {
+      "id": "azmerianimals38",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "azmerianimals39",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion: 15% increased Evasion Rating"
+    },
+    {
+      "id": "azmerianimals42",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[18/24] The Wild Cat: +12% EV as Deflection, +40% EV while moving, +10 DEX."
+    },
+    {
+      "id": "attributes34",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity48",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "attributes11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity47",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity46",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "dexterity9",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "evasion_and_energy_shield5",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion and Energy Shield: 12% increased Evasion Rating; 12% increased maximum Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield8",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion and Energy Shield: 12% increased Evasion Rating; 12% increased maximum Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield22",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion and Energy Shield: 12% increased Evasion Rating; 12% increased maximum Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield11",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[19/24] Spectral Ward: +1 max ES per 12 Item EV on Body Armour."
+    },
+    {
+      "id": "evasion_and_energy_shield33",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Energy Shield Delay: Gain Deflection Rating equal to 5% of Evasion Rating; 4% faster start of Energy Shield Recharge"
+    },
+    {
+      "id": "evasion_and_energy_shield32",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion and Energy Shield: 12% increased Evasion Rating; 12% increased maximum Energy Shield"
+    },
+    {
+      "id": "evasion_and_energy_shield31",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[20/24] First Principle of the Hollow: +20% EV/ES, +5% Cold & Lightning Res."
+    },
+    {
+      "id": "evasion_and_energy_shield29_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Energy Shield Delay: Gain Deflection Rating equal to 5% of Evasion Rating; 4% faster start of Energy Shield Recharge"
+    },
+    {
+      "id": "evasion_and_energy_shield34",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Energy Shield Delay: Gain Deflection Rating equal to 5% of Evasion Rating; 4% faster start of Energy Shield Recharge"
+    },
+    {
+      "id": "evasion_and_energy_shield28",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[21/24] First Teachings of the Keeper: +5% Fire & Chaos Res, +8% EV as Deflection, 10% faster ES recharge."
+    },
+    {
+      "id": "evasion_and_energy_shield37",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[22/24] The Hollowkeeper: 50% reduced Curse effect, 35% reduced Non-Damaging Ailment effect."
+    },
+    {
+      "id": "intelligence67",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "attributes12",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "energy_shield_recovery8",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Energy Shield Delay: Gain Deflection Rating equal to 5% of Evasion Rating; 4% faster start of Energy Shield Recharge"
+    },
+    {
+      "id": "energy_shield_recovery7",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Energy Shield Delay: Gain Deflection Rating equal to 5% of Evasion Rating; 4% faster start of Energy Shield Recharge"
+    },
+    {
+      "id": "energy_shield_recovery6",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Deflection and Energy Shield Delay: Gain Deflection Rating equal to 5% of Evasion Rating; 4% faster start of Energy Shield Recharge"
+    },
+    {
+      "id": "energy_shield_recovery13",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[23/24] The Soul Meridian: +8% EV as Deflection, 8% faster ES recharge, +10% non-Minion Res Eff."
+    },
+    {
+      "id": "intelligence68",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "intelligence69",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Attribute: +5 to any Attribute"
+    },
+    {
+      "id": "stun_threshold_from_energy_shield13",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Stun and Ailment Threshold from Energy Shield: Add 8% of maximum Energy Shield to your Stun Threshold; Add 8% of maximum Energy Shield to your Ailment Threshold"
+    },
+    {
+      "id": "stun_threshold_from_energy_shield20",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Ailment Threshold from Energy Shield: Add 12% of maximum Energy Shield to your Ailment Threshold"
+    },
+    {
+      "id": "stun_threshold_from_energy_shield21",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "[24/24] Shimmering Mirage: +30% max ES to Ailment Threshold, 10% reduced Ailment duration."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemWildProtector",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Trial 1 Ascendancy Bear! Auto-4th socket @ Lv 65 & auto-5th @ Lv 90 (NEVER spend Jeweller Orbs on it).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMinionMeleeSplash",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Clear splash until Melee Splash Belt (swap Minion Splash II in early maps)."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemLoyalty",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "10% hit DR (max 1 Loyalty gem total per character in 1.0!)."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemEnormity",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core physical/size scaling (or Chaos Attunement in Min-Max)."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Upgrade from Feeding Frenzy I."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Upgrade from Rapid Attacks I (replace Splash once Belt acquired)."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRageThree",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Massive companion melee DPS."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Late/Min-Max scaling with Despair + Evergrasping Ring."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemTameBeast",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Trial 2 (The Natural Order + Trusted Kinship): tame Mighty Silverfist (Act 3 Jungle Ruins) -> upgrade Zekoa / Croilla Sergeant (Extra Crits); + Haste Aura Boar (Troubled Camp).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemEnormity",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core Monkey slam scaling (drop Supercritical once Zekoa has Extra Crits)."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core #1 Jeweller target."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core attack speed."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRageThree",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Massive slam damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Pairs with Despair & Evergrasping Ring."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemTangmazusThurible",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Late Lineage support (or Dialla's Desire / Uul-Netol's Embrace for pinnacles)."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWolfPack",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Replaces Haste Aura Boar once Monkey hits ~800k+ DPS (9-10 wolves for fast map clear).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemFeedingFrenzyTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Wolf speed & damage."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemTecrodsRevenge",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Clear speed scaling."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemEnormity",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Core wolf damage (or Rapid Attacks II in Min-Max)."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRageThree",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Wolf melee damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChaosInfusion",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Pairs with Despair + Evergrasping Ring."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSkeletalWarriorWeaponSkill",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "0-2 free from Rattling Sceptre — primary Pain Offering sacrifice target.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemLastGasp",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Keeps Pain Offering active."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDeathmarch",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Survivability."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Extra minion life."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMaim",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Utility."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemElementalArmy",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Minion ele res."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSkeletalCleric",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "1-3 Clerics keep Companions healed & cover the 15s companion revive timer (keep INT <= Lv 18).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemLastGasp",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Revive insurance."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Cleric survivability."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Faster heals."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Buff/heal uptime."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPainOffering",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Press on packs & bosses — sacrifices free Skeletal Warrior.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemDanseMacabre",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "90% poe.ninja staple!"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Offering uptime."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemAblation",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Stronger offering payoff."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Spike life."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Aura AoE."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemSnipersMark",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Swap from Freezing Mark in Act 5-6+ on Rares/Bosses.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemSingleOutTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Endgame mark damage."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemEternalMark",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Mark persistence."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChargedMark",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Mark payoff."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSecondWindThree",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Extra mark charge."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Faster mark CD."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Boss/rare Chaos curse (keep gem <= Lv 18 for 137-157 INT budget).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Stronger curse effect."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemCursedGround",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Ground-zone curse."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Lower mana cost."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Longer curse."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Bigger curse area."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Early Spirit armor-break / poison until swapping to CI + Convalescence.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCorrosion",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Breaks armour for Silverfist."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Core EV/ES recovery in maps (replaces Skeletal Snipers).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Faster Ghost Shroud recovery."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Evasion scaling + melee knockback/blind/pin safety.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBlindTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Blinds attackers."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPinTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Pins attackers."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMaim",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Slows attackers."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Larger pulse AoE."
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Post-Trial 3 (The Mórrigan's Balance): Runemastered Tyranny's Grip (400+ pDPS + Greater Iron Rune), high-pDPS Rare Helix/Grand Spear, or +2 Trenchtimbre (Greater Rune of Leadership)."
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Rattling Sceptre (+3 @ ilvl 55 / +4 @ ilvl 78 Minion Skills, % Spirit, Allies in Presence % Dmg / AS / Res, Ox Idol)."
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "+2 Minion Skills, high flat/% ES or EV/ES, Resistances."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "High EV/ES Sleek Jacket (Lv 65) / Falconer's Jacket (Lv 75, 5% MS) w/ # Spirit, Deflection, Craiceann's Rune of Warding (drop Enfolding Dawn once 280+ Spirit without it)."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Treefingers (Riveted Mitts, 19% meta) or high EV/ES Gloves + Resistances."
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "30%+ Movement Speed + EV/ES + Resistances."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Solar Amulet / Rare (+2/+3 Minion Skills, # Spirit, Life/ES, Res). Anoint: Warlord Leader (or High Alert)."
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Life/ES + Resistances (Amethyst for Chaos Res — do NOT equip Evergrasping Ring until CI!)."
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Minion Damage, Minion Attack/Cast Speed, Minion Crit Multi, Resistances."
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "MANDATORY CRAFT: Rare Belt with \"Minions' Strikes have Melee Splash\" (Genesis Tree / Breach Desecration ONLY — lets Wild Protector drop Minion Splash -> Rapid Attacks II)."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Instant Life Flask + Mana Flask."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "Thawing Charm (Freeze immune), Stone Charm (Stun), Silver Charm (Slow), Staunching Charm (Bleed)."
+    }
+  ]
+}

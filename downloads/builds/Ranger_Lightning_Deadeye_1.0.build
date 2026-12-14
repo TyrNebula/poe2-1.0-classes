@@ -1,0 +1,1298 @@
+{
+  "name": "Ranger 1.0 - Lightning Deadeye (Non-Crit Starter -> Endgame)",
+  "author": "PoE2-Companion",
+  "link": "",
+  "description": "PoE 2 Patch 1.0.0 Conquerors of Wraeclast Starter: Non-Crit Life/Evasion Lightning Arrow + Lightning Rod + Herald of Thunder + Barrage Deadeye. Avoids 1.0 passive-tree crit trap until endgame Bow + Crit Gloves.",
+  "ascendancy": "Ranger1",
+  "passives": [
+    {
+      "id": "evasion11",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity25",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity24_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity23_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranger_huntress_notable1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Core Lv5: Blur (+4% MS, +20% Evasion, +10 Dex)"
+    },
+    {
+      "id": "flasks19_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "flasks21",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Path notable: Combat Alchemy"
+    },
+    {
+      "id": "flasks20_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Core Lv8: Honed Instincts (+10% Proj Speed, +6% Attack Speed)"
+    },
+    {
+      "id": "projectiles16",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "projectiles23",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Clean Shot (+15% Pierce, +15% Proj Damage)"
+    },
+    {
+      "id": "dexterity31",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranged1",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranged2",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranged4",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranged31",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Careful Aim (+15% Accuracy, +20% Proj Damage)"
+    },
+    {
+      "id": "dexterity15",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "dexterity14",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "dexterity87",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "dexterity8",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "dexterity3",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "dexterity4_",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "dexterity5",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "dexterity6",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "intelligence10",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "lightning43",
+      "level_interval": [
+        10,
+        100
+      ]
+    },
+    {
+      "id": "lightning41",
+      "level_interval": [
+        10,
+        100
+      ],
+      "additional_text": "Essence of the Storm (5% Extra Lightning, +30% Shock chance)"
+    },
+    {
+      "id": "evasion4",
+      "level_interval": [
+        15,
+        100
+      ]
+    },
+    {
+      "id": "evasion39",
+      "level_interval": [
+        15,
+        100
+      ],
+      "additional_text": "Catlike Agility (+25% Evasion, +40% on Dodge Roll)"
+    },
+    {
+      "id": "dexterity18",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "dexterity19",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "dexterity36",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "elemental29",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "elemental24",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "elemental23",
+      "level_interval": [
+        20,
+        100
+      ]
+    },
+    {
+      "id": "elemental32",
+      "level_interval": [
+        20,
+        100
+      ],
+      "additional_text": "Harness the Elements (+20% Damage per Ele Ailment on enemy)"
+    },
+    {
+      "id": "attributes66",
+      "level_interval": [
+        24,
+        100
+      ]
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        24,
+        100
+      ]
+    },
+    {
+      "id": "dexterity40",
+      "level_interval": [
+        24,
+        100
+      ]
+    },
+    {
+      "id": "shock8",
+      "level_interval": [
+        24,
+        100
+      ]
+    },
+    {
+      "id": "shock7",
+      "level_interval": [
+        24,
+        100
+      ]
+    },
+    {
+      "id": "shock12",
+      "level_interval": [
+        24,
+        100
+      ],
+      "additional_text": "General Electric (+40% Shock chance, +5% Lightning Attack Speed)"
+    },
+    {
+      "id": "dexterity33",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "attributes67",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "dexterity66",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "lightning11",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "lightning12",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "lightning13",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "lightning14",
+      "level_interval": [
+        28,
+        100
+      ]
+    },
+    {
+      "id": "lightning37",
+      "level_interval": [
+        28,
+        100
+      ],
+      "additional_text": "Spreading Shocks (50% chance for Shocks to spread 1.5m)"
+    },
+    {
+      "id": "dexterity70",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "dexterity69",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "dexterity30_",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength37",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength36",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength38",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength39_",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength40_",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength41",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength42",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength22",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength21",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength19",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength58",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength57",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength11",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength2",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "strength45_",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "elemental8_",
+      "level_interval": [
+        32,
+        100
+      ]
+    },
+    {
+      "id": "lightning31",
+      "level_interval": [
+        32,
+        100
+      ],
+      "additional_text": "Sigil of Lightning (+30% Hit Damage vs Shocked enemies)"
+    },
+    {
+      "id": "intelligence77",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "intelligence78",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "intelligence79",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "intelligence85",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "intelligence84",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "intelligence17",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "intelligence16",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "intelligence88",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "lightning_penetration8",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "lightning_penetration10",
+      "level_interval": [
+        36,
+        100
+      ]
+    },
+    {
+      "id": "lightning_penetration25",
+      "level_interval": [
+        36,
+        100
+      ],
+      "additional_text": "Breath of Lightning (Penetrates 15% Lightning Res)"
+    },
+    {
+      "id": "dexterity65_",
+      "level_interval": [
+        40,
+        100
+      ]
+    },
+    {
+      "id": "strength87",
+      "level_interval": [
+        40,
+        100
+      ]
+    },
+    {
+      "id": "dexterity64",
+      "level_interval": [
+        40,
+        100
+      ]
+    },
+    {
+      "id": "attributes19",
+      "level_interval": [
+        40,
+        100
+      ]
+    },
+    {
+      "id": "attributes20-",
+      "level_interval": [
+        40,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks3",
+      "level_interval": [
+        40,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks4",
+      "level_interval": [
+        40,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks10",
+      "level_interval": [
+        40,
+        100
+      ],
+      "additional_text": "Forces of Nature (Attacks Penetrate 15% Ele Res)"
+    },
+    {
+      "id": "dexterity22",
+      "level_interval": [
+        48,
+        100
+      ]
+    },
+    {
+      "id": "frenzy_charges11",
+      "level_interval": [
+        48,
+        100
+      ]
+    },
+    {
+      "id": "frenzy_charges10",
+      "level_interval": [
+        48,
+        100
+      ]
+    },
+    {
+      "id": "frenzy_charges8",
+      "level_interval": [
+        48,
+        100
+      ],
+      "additional_text": "Savagery (20% chance for +1 Frenzy Charge)"
+    },
+    {
+      "id": "attributes37",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "dexterity80",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "attributes9",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "dexterity81",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "dexterity82_",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "dexterity55",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "dexterity52",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "bow5",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "bow8",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "bow13",
+      "level_interval": [
+        54,
+        100
+      ],
+      "additional_text": "Feathered Fletching (Proj Speed also scales Bow Damage)"
+    },
+    {
+      "id": "dexterity51",
+      "level_interval": [
+        60,
+        100
+      ]
+    },
+    {
+      "id": "attributes10",
+      "level_interval": [
+        60,
+        100
+      ]
+    },
+    {
+      "id": "dexterity50",
+      "level_interval": [
+        60,
+        100
+      ]
+    },
+    {
+      "id": "evasion24_",
+      "level_interval": [
+        60,
+        100
+      ]
+    },
+    {
+      "id": "evasion21",
+      "level_interval": [
+        60,
+        100
+      ]
+    },
+    {
+      "id": "evasion28",
+      "level_interval": [
+        60,
+        100
+      ]
+    },
+    {
+      "id": "evasion33",
+      "level_interval": [
+        60,
+        100
+      ],
+      "additional_text": "Beastial Skin (100% increased Evasion from Body Armour)"
+    },
+    {
+      "id": "evasion27",
+      "level_interval": [
+        68,
+        100
+      ]
+    },
+    {
+      "id": "evasion22",
+      "level_interval": [
+        68,
+        100
+      ]
+    },
+    {
+      "id": "evasion32",
+      "level_interval": [
+        68,
+        100
+      ],
+      "additional_text": "Enhanced Reflexes (+20% Evasion, Deflection = 5% Evasion)"
+    },
+    {
+      "id": "shock9",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "shock10",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "dexterity43",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "projectiles13",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "projectiles12",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "projectiles10",
+      "level_interval": [
+        74,
+        100
+      ]
+    },
+    {
+      "id": "ranged30_",
+      "level_interval": [
+        74,
+        100
+      ],
+      "additional_text": "Kite Runner (+3% MS, +15% Proj Speed, +15% Proj Damage)"
+    },
+    {
+      "id": "bow19",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow20",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow21",
+      "level_interval": [
+        80,
+        100
+      ]
+    },
+    {
+      "id": "bow23",
+      "level_interval": [
+        80,
+        100
+      ],
+      "additional_text": "Quick Fingers (+24% Surpassing chance for +1 Arrow)"
+    },
+    {
+      "id": "AscendancyRanger1Start",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Deadeye Ascendancy Start"
+    },
+    {
+      "id": "AscendancyRanger1Small3",
+      "level_interval": [
+        22,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable3",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "ASC 1 (Act 2): Gathering Winds \u2014 Tailwind speed/evasion on skill use"
+    },
+    {
+      "id": "AscendancyRanger1Small2",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Small1__",
+      "level_interval": [
+        38,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable1",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "ASC 2 (Act 3): Endless Munitions \u2014 Skills fire +1 additional Projectile"
+    },
+    {
+      "id": "AscendancyRanger1Small7",
+      "level_interval": [
+        55,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable7",
+      "level_interval": [
+        55,
+        100
+      ],
+      "additional_text": "ASC 3: Called Shots \u2014 auto-marks enemies in Presence"
+    },
+    {
+      "id": "AscendancyRanger1Small8",
+      "level_interval": [
+        70,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable4",
+      "level_interval": [
+        70,
+        100
+      ],
+      "additional_text": "ASC 4: Mirage Deadeye \u2014 dodge roll spawns bow Mirage"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemLightningArrow",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Main Pack Clear (Lv1+): Chains lightning beams off hit enemies & detonates Lightning Rods.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Rapid Attacks I (+Attack Speed)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Lightning Attunement (+Extra Lightning Damage)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemChain",
+          "level_interval": [
+            14,
+            100
+          ],
+          "additional_text": "Chain I (upgrade to Chain II later for wider pack clear)"
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemInnervate",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Innervate (flat added Lightning after killing Shocked enemy)"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemLightningRod",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Single-Target Boss Shredder (Lv1+): Drop under boss, then spam Lightning Arrow to detonate bursts.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemScattershot",
+          "level_interval": [
+            1,
+            100
+          ],
+          "additional_text": "Multishot I (drops extra rods per cast)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            10,
+            100
+          ],
+          "additional_text": "Elemental Armament I (+More Elemental Attack Damage)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConduction",
+          "level_interval": [
+            14,
+            100
+          ],
+          "additional_text": "Shock (higher Shock chance on bosses)"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Concentrated Area (+More rod burst damage)"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+      "level_interval": [
+        10,
+        100
+      ],
+      "additional_text": "Core Spirit Buff (30 Spirit): Calls down lightning bolts on Shocked kills.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLongshot",
+          "level_interval": [
+            10,
+            100
+          ],
+          "additional_text": "Longshot I / Elemental Armament for stronger bolts"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "Core Spirit Defense (30 Spirit): Huge Evasion multiplier + knockback gale when hit.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalism",
+          "level_interval": [
+            14,
+            100
+          ],
+          "additional_text": "Cannibalism I (Life on Kill sustain)"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBarrage",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Boss Burst: Cast before Lightning Rod or Lightning Arrow to repeat volleys.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemSecondWind",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Second Wind I (+1 cooldown charge)"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemVoltaicMark",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "Boss Mark: Boosts Shock chance & triggers a Lightning nova on kill.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            22,
+            100
+          ],
+          "additional_text": "Prolonged Duration I"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemTornadoShot",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "Endgame Boss Multiplier: Fires splits of Lightning Arrow into Tornado for huge single-target.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            41,
+            100
+          ],
+          "additional_text": "Prolonged Duration II"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemGhostDance",
+      "level_interval": [
+        52,
+        100
+      ],
+      "additional_text": "Endgame Hybrid EV/ES Layer (30 Spirit): Swap in once running EV/ES hybrid chest/helm.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "BOW: High Flat Lightning + Flat Phys + Attack Speed (+Projectiles on Dualstring/Gemini Bow). Non-crit in 1.0 campaign!"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "QUIVER (Broadhead / Primed / Penetrating): Flat Lightning/Phys Damage + Bow Damage + Attack Speed + Projectile Speed."
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "EV (or EV/ES late): High Life + Fire/Cold/Lightning Res + Accuracy."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "HIGH EVASION (pairs w/ Beastial Skin): Life + Tri-Res + Spirit (need 60-90+ Spirit for Herald of Thunder + Wind Dancer + Ghost Dance)."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "GLOVES: Flat Lightning / Flat Phys Attack Damage + Attack Speed + Life + Res (1.0 Gloves can roll Crit Chance if swapping crit at T15+)."
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "BOOTS: Movement Speed #1 (10% -> 20-35%) + Life + Resistances."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "AMULET: +Spirit / +Projectile Skill Levels / Life / Resistances."
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "RING 1: Flat Lightning Damage to Attacks + Life + Resistances."
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "RING 2: Flat Lightning/Phys Damage to Attacks + Life + Resistances."
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "BELT: Extra Charm Slots (up to 6 in 1.0!) + Life + Resistances."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "LIFE FLASK: Instant / Increased Recovery + Bleed Immunity."
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "MANA FLASK: High Mana Recovery for Lightning Rod / Barrage boss spam."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "slot_x": 0,
+      "slot_y": 0,
+      "additional_text": "CHARM 1: Freeze Immunity (Thawing Charm)."
+    },
+    {
+      "inventory_id": "Charm1",
+      "level_interval": [
+        12,
+        100
+      ],
+      "slot_x": 1,
+      "slot_y": 0,
+      "additional_text": "CHARM 2-6: Stun / Shock / Ignite Charms."
+    }
+  ]
+}
